@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07101e">
+  <meta name="description" content="Una stella vera, scelta e dedicata simbolicamente a Ilaria. Scopri Nunki, la sua storia e dove si trova nel cielo in questo momento.">
+  <title>Nunki — Una stella per Ilaria</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#inizio" aria-label="Nunki, torna all'inizio">
+      <span class="brand-mark">✦</span><span>NUNKI<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigazione principale">
+      <a href="#stella">La stella</a>
+      <a href="#adesso">Dove si trova</a>
+      <a href="#storia">La sua storia</a>
+      <a href="#sagittario">Sagittario</a>
+    </nav>
+    <a class="nav-cta" href="#adesso">Trovala nel cielo <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inizio">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> UNA DEDICA TRA LE STELLE <span class="eyebrow-line"></span></p>
+        <p class="hero-kicker">PER ILARIA · 16 DICEMBRE</p>
+        <h1>Una stella.<br><em>Scelta per te.</em></h1>
+        <p class="hero-description">Nel cielo esistono luci che brillano da molto prima di noi. Ne abbiamo scelta una, l’abbiamo cercata tra le costellazioni e da oggi ha un significato speciale: <strong>il tuo.</strong></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#stella">Conosci la tua stella <span>↓</span></a>
+          <a class="text-link" href="#adesso">Dove guardare stanotte <span>↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="pulse-dot"></span> UNA STELLA REALE · UNA DEDICA PERSONALE</div>
+      </div>
+      <div class="hero-art reveal" aria-label="Illustrazione della costellazione del Sagittario con Nunki evidenziata">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <svg class="hero-constellation" viewBox="0 0 520 520" role="img" aria-label="Schema illustrativo della costellazione del Sagittario">
+          <defs>
+            <radialGradient id="nunkiGlow"><stop offset="0" stop-color="#fff5cf"/><stop offset=".2" stop-color="#e8c77d"/><stop offset="1" stop-color="#e8c77d" stop-opacity="0"/></radialGradient>
+            <filter id="softGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <g class="const-lines">
+            <path d="M91 305 L154 260 L212 294 L273 225 L352 190 L400 250 L350 319 L273 225 L226 130 L154 260 L118 386 L212 294 L350 319 L408 390"/>
+            <path d="M226 130 L310 93 L352 190"/>
+          </g>
+          <g class="const-stars">
+            <circle cx="91" cy="305" r="3"/><circle cx="154" cy="260" r="4"/><circle cx="212" cy="294" r="3"/><circle cx="273" cy="225" r="4"/><circle cx="352" cy="190" r="4"/><circle cx="400" cy="250" r="3"/><circle cx="350" cy="319" r="3"/><circle cx="226" cy="130" r="3"/><circle cx="310" cy="93" r="2.5"/><circle cx="118" cy="386" r="2"/><circle cx="408" cy="390" r="2"/>
+          </g>
+          <circle class="nunki-halo" cx="350" cy="319" r="48" fill="url(#nunkiGlow)"/>
+          <circle class="nunki-core" cx="350" cy="319" r="6" filter="url(#softGlow)"/>
+          <path class="nunki-leader" d="M358 325 L406 367 L465 367"/>
+          <text class="nunki-label" x="464" y="357" text-anchor="end">NUNKI</text>
+          <text class="nunki-sub" x="464" y="382" text-anchor="end">σ SAGITTARII</text>
+        </svg>
+        <div class="hero-art-caption"><span>18h 55m 15.9s</span><span>−26° 17′ 48″</span></div>
+        <div class="hero-art-stamp"><span>HIP</span><strong>92855</strong><span>J2000</span></div>
+      </div>
+      <div class="hero-bottomline"><span>SCORRI PER ESPLORARE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="section-wrap star-section" id="stella">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 — IDENTITÀ CELESTE</p>
+        <h2>Ti presento <em>Nunki.</em></h2>
+        <p>Non è una stella inventata per un certificato. È un astro reale, catalogato dagli astronomi e visibile a occhio nudo quando il cielo e l’orizzonte lo permettono.</p>
+      </div>
+      <div class="star-intro-grid">
+        <div class="star-name-card reveal">
+          <div class="star-card-top"><span>LA TUA STELLA</span><span class="tiny-star">✧</span></div>
+          <div class="star-name">NUNKI</div>
+          <div class="star-designation">SIGMA SAGITTARII · σ SGR</div>
+          <div class="star-card-divider"></div>
+          <p>La luce che abbiamo scelto per raccontare la tua storia.</p>
+          <div class="star-card-meta"><span>HIPPARCOS</span><strong>92855</strong></div>
+        </div>
+        <div class="fact-grid reveal">
+          <article class="fact-card"><span class="fact-icon">◉</span><span class="fact-label">DISTANZA</span><strong>~228 <small>anni luce</small></strong><p>La luce che vediamo oggi è partita circa 228 anni fa.</p></article>
+          <article class="fact-card"><span class="fact-icon">✧</span><span class="fact-label">MAGNITUDINE</span><strong>2,05</strong><p>Abbastanza luminosa da essere vista senza telescopio, con cielo adatto.</p></article>
+          <article class="fact-card"><span class="fact-icon">◌</span><span class="fact-label">TIPO SPETTRALE</span><strong>B2.5 V</strong><p>Una stella calda, bianco-azzurra, della sequenza principale.</p></article>
+          <article class="fact-card"><span class="fact-icon">⌁</span><span class="fact-label">TEMPERATURA</span><strong>~18.900 <small>K</small></strong><p>La sua superficie è molto più calda di quella del Sole.</p></article>
+        </div>
+      </div>
+      <div class="data-strip reveal">
+        <div><span>COORDINATE EQUATORIALI J2000</span><strong>18h 55m 15,93s <i>·</i> −26° 17′ 48,2″</strong></div>
+        <div><span>COSTELLAZIONE</span><strong>Sagittario <i>♐</i></strong></div>
+        <div><span>NOME UFFICIALE</span><strong>Approvato dalla IAU nel 2016</strong></div>
+      </div>
+      <p class="fine-print reveal">I dati stellari sono valori di catalogo arrotondati. Distanza e parametri fisici possono variare leggermente tra le diverse riduzioni e fonti astronomiche.</p>
+    </section>
+
+    <section class="live-section" id="adesso">
+      <div class="section-wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 — IL CIELO IN TEMPO REALE</p>
+          <h2>Dov’è Nunki <em>adesso?</em></h2>
+          <p>La posizione cambia continuamente mentre la Terra ruota. Usa la posizione del dispositivo o scegli una località: calcoleremo in quale direzione guardare, quanto è alta sull’orizzonte e quando sarà visibile.</p>
+        </div>
+        <div class="live-grid">
+          <div class="live-main-card reveal">
+            <div class="live-card-header"><div><span class="live-label">POSIZIONE APPARENTE</span><h3>Il tuo cielo, ora</h3></div><div class="live-indicator"><span class="pulse-dot"></span> AGGIORNAMENTO LIVE</div></div>
+            <div class="location-panel">
+              <div class="location-current"><span class="location-pin">⌖</span><div><strong id="locationName">Località non impostata</strong><small id="locationCoords">Attiva il GPS o inserisci una città</small></div></div>
+              <button class="button button-outline" id="gpsButton" type="button"><span>◎</span> Usa la mia posizione</button>
+            </div>
+            <div class="manual-location">
+              <label for="cityInput">Oppure cerca una città</label>
+              <div class="search-row"><input id="cityInput" type="search" placeholder="Es. Milano, Roma, Torino" autocomplete="off"><button id="citySearchButton" class="icon-button" type="button" aria-label="Cerca città">↗</button></div>
+              <details class="coords-details"><summary>Inserisci coordinate manualmente</summary><div class="coords-row"><label>Latitudine<input id="manualLat" type="number" step="any" min="-90" max="90" placeholder="45.46"></label><label>Longitudine<input id="manualLon" type="number" step="any" min="-180" max="180" placeholder="9.19"></label></div><button id="manualCoordsButton" class="button button-small" type="button">Usa queste coordinate</button></details>
+              <p class="location-feedback" id="locationFeedback" aria-live="polite">La posizione GPS viene letta dal browser e usata soltanto su questo dispositivo.</p>
+            </div>
+            <div class="live-divider"></div>
+            <div class="live-stats-grid">
+              <div class="live-stat"><span>ALTITUDINE</span><strong id="altitudeValue">—<small>°</small></strong><p id="altitudeHint">Sopra l’orizzonte</p></div>
+              <div class="live-stat"><span>AZIMUT</span><strong id="azimuthValue">—<small>°</small></strong><p id="azimuthHint">Direzione cardinale</p></div>
+              <div class="live-stat"><span>STATO</span><strong class="state-value" id="visibilityValue">In attesa</strong><p id="visibilityHint">Imposta una posizione</p></div>
+            </div>
+            <div class="compass-wrap">
+              <div class="compass" id="compass" aria-label="Bussola con indicazione della direzione di Nunki">
+                <span class="compass-cardinal north">N</span><span class="compass-cardinal east">E</span><span class="compass-cardinal south">S</span><span class="compass-cardinal west">O</span>
+                <span class="compass-degree d45">45°</span><span class="compass-degree d135">135°</span><span class="compass-degree d225">225°</span><span class="compass-degree d315">315°</span>
+                <div class="compass-needle" id="compassNeedle"><span class="needle-tail"></span><span class="needle-tip"></span></div>
+                <div class="compass-center">✦</div>
+              </div>
+              <div class="compass-caption"><strong>Direzione in cui guardare</strong><span id="compassCaption">La bussola comparirà dopo aver impostato la posizione.</span><small>Azimut misurato da Nord in senso orario.</small></div>
+            </div>
+            <div class="horizon-meter"><div class="horizon-labels"><span>ORIZZONTE</span><strong id="horizonPositionText">Altitudine non disponibile</strong><span>ZENIT · 90°</span></div><div class="horizon-track"><div class="horizon-fill" id="horizonFill"></div><div class="horizon-marker" id="horizonMarker"></div></div><p>Un valore positivo indica che Nunki è sopra l’orizzonte geometrico. Alberi, edifici, foschia e inquinamento luminoso possono impedirne la vista.</p></div>
+          </div>
+          <aside class="live-side reveal">
+            <div class="time-card"><span class="live-label">ORA LOCALE DEL DISPOSITIVO</span><strong id="localClock">--:--:--</strong><span id="localDate">In attesa dell’orologio</span><div class="time-card-divider"></div><div class="time-meta"><span>DATA / ORA</span><strong id="utcClock">UTC —</strong></div></div>
+            <div class="events-card"><span class="live-label">PROSSIMI EVENTI</span><h3>Il percorso di Nunki</h3><div class="event-row"><span class="event-icon">↗</span><div><small>PROSSIMA LEVATA</small><strong id="riseTime">—</strong><em id="riseDate">Calcolo in attesa</em></div></div><div class="event-row"><span class="event-icon">✦</span><div><small>CULMINAZIONE · PUNTO PIÙ ALTO</small><strong id="transitTime">—</strong><em id="transitDate">Calcolo in attesa</em></div></div><div class="event-row"><span class="event-icon">↘</span><div><small>PROSSIMO TRAMONTO</small><strong id="setTime">—</strong><em id="setDate">Calcolo in attesa</em></div></div><p class="event-note">Orari calcolati per la località selezionata e il fuso orario del dispositivo. Eventi riferiti all’orizzonte geometrico.</p></div>
+          </aside>
+        </div>
+        <div class="live-disclaimer reveal"><span>ⓘ</span><p><strong>Un piccolo dettaglio importante.</strong> Questi sono calcoli astronomici, non una fotografia del cielo né una previsione meteo. La stella può risultare sopra l’orizzonte ma non essere visibile a causa di nuvole, luci o ostacoli. Per l’osservazione reale serve un orizzonte libero verso la direzione indicata.</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap story-section" id="storia">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 — UNA STORIA LUNGA MILLENNI</p>
+        <h2>Una luce con <em>memoria.</em></h2>
+        <p>Molto prima dei telescopi moderni, gli esseri umani osservavano il cielo per orientarsi, misurare il tempo e dare un nome alle figure tra le stelle.</p>
+      </div>
+      <div class="story-layout">
+        <div class="story-visual reveal"><div class="story-orb"><div class="story-orb-core"></div><span class="story-ring ring-a"></span><span class="story-ring ring-b"></span><span class="story-star-label">σ SGR</span></div><div class="story-visual-caption">UNA STELLA · MOLTE GENERAZIONI</div></div>
+        <div class="story-copy reveal"><div class="timeline-item"><span class="timeline-date">ANTICHITÀ</span><div><h3>Il cielo come mappa</h3><p>Il nome Nunki ha radici nella tradizione astronomica mesopotamica. La stella è stata collegata alla cosiddetta “Stella della proclamazione del mare”, citata nella tradizione della Tavola eufratica delle Trenta Stelle. La ricostruzione storica del nome non è del tutto certa.</p></div></div><div class="timeline-item"><span class="timeline-date">NAVIGAZIONE</span><div><h3>Una luce per orientarsi</h3><p>Nunki è una delle stelle brillanti selezionate per la navigazione astronomica: la sua posizione riconoscibile l’ha resa utile a chi leggeva il cielo per determinare la propria rotta.</p></div></div><div class="timeline-item"><span class="timeline-date">2016</span><div><h3>Un nome riconosciuto</h3><p>Il nome proprio Nunki è stato approvato ufficialmente dall’Unione Astronomica Internazionale il 21 agosto 2016 per identificare Sigma Sagittarii.</p></div></div></div>
+      </div>
+      <div class="quote-band reveal"><span class="quote-mark">“</span><p>Non possiamo possedere una stella. Possiamo però sceglierne una, imparare a riconoscerla e dedicarla a qualcuno.</p><span class="quote-sign">UNA DEDICA PER ILARIA</span></div>
+    </section>
+
+    <section class="zodiac-section" id="sagittario">
+      <div class="section-wrap zodiac-grid">
+        <div class="zodiac-copy reveal"><p class="eyebrow">04 — IL TUO SEGNO</p><h2>Il cielo del <em>Sagittario.</em></h2><p>Il 16 dicembre ricade nel segno zodiacale del Sagittario secondo lo zodiaco tropicale. In astrologia, questo segno è tradizionalmente associato al viaggio, alla ricerca, alla curiosità e al desiderio di guardare oltre.</p><p>Il suo simbolo è l’arciere: una figura che tende l’arco verso qualcosa che ancora non conosce. È una bella immagine da associare a una stella scelta per ricordare che c’è sempre qualcosa da esplorare.</p><div class="zodiac-tags"><span>ESPLORAZIONE</span><span>LIBERTÀ</span><span>CURIOSITÀ</span><span>ORIZZONTI</span></div><small class="astrology-note">La descrizione astrologica è simbolica e culturale, non una caratteristica scientificamente dimostrata delle persone nate in questa data.</small></div>
+        <div class="zodiac-emblem reveal"><div class="zodiac-ring"><span class="zodiac-glyph">♐</span><span class="zodiac-arc arc-top">NOV · DIC</span><span class="zodiac-arc arc-bottom">IL SAGITTARIO</span><span class="zodiac-small-star star-a">✦</span><span class="zodiac-small-star star-b">✧</span><span class="zodiac-small-star star-c">✦</span></div><div class="zodiac-date">16 <span>DICEMBRE</span></div></div>
+      </div>
+    </section>
+
+    <section class="closing-section section-wrap reveal">
+      <div class="closing-stars" aria-hidden="true">✦　·　✧　　　·　✦</div>
+      <p class="eyebrow">UNA DEDICA CHE GUARDA LONTANO</p>
+      <h2>Quando alzerai gli occhi,<br><em>saprai quale luce cercare.</em></h2>
+      <p>Da oggi, nel nostro piccolo universo, quella stella ha il tuo nome.</p>
+      <div class="closing-signature">PER ILARIA <span>✦</span> 16 DICEMBRE</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><span>✦</span> NUNKI.</div>
+    <p>Una stella reale. Una dedica personale.</p>
+    <div class="footer-links"><a href="#stella">Dati astronomici</a><a href="#adesso">Posizione live</a><a href="#fonti">Fonti</a></div>
+    <div class="footer-bottom"><span>Questo sito è un progetto commemorativo privato, non un servizio di denominazione stellare.</span><span>© <span id="yearNow">2026</span> · FATTO CON CURA</span></div>
+    <div class="sources" id="fonti"><details><summary>Fonti e metodo di calcolo</summary><div class="sources-content"><p><strong>Identificazione e coordinate:</strong> SIMBAD Astronomical Database, oggetto Nunki / HD 175191 / HIP 92855. Coordinate ICRS J2000: 18 55 15.92650, −26 17 48.2068.</p><p><strong>Parametri stellari:</strong> magnitudine apparente ~2,05; classe spettrale B2.5 V; distanza indicativa ~228 anni luce; temperatura ~18.900 K. Valori compilati da cataloghi e schede astronomiche; possono differire tra fonti.</p><p><strong>Nome proprio:</strong> IAU Working Group on Star Names (WGSN), approvazione del nome Nunki nel 2016.</p><p><strong>Posizione nel cielo:</strong> calcolo locale basato su coordinate J2000, moto proprio approssimato, precessione IAU 1976, tempo siderale medio e trasformazione equatoriale-orizzontale. Non applica rifrazione atmosferica, parallasse stellare o correzioni topocentriche; precisione adeguata a una guida orientativa, non alla navigazione.</p><p><strong>Ricerca città:</strong> Nominatim / OpenStreetMap. I dati della posizione GPS non vengono inviati dal sito a un server: restano nel browser. La ricerca di una città invia invece il testo cercato al servizio di geocodifica.</p><ul><li><a href="https://simbad.cds.unistra.fr/simbad/" target="_blank" rel="noopener">SIMBAD Astronomical Database</a></li><li><a href="https://www.iau.org/public/themes/naming_stars/" target="_blank" rel="noopener">International Astronomical Union — Naming Stars</a></li><li><a href="https://www.star-facts.com/nunki/" target="_blank" rel="noopener">Nunki — Star Facts</a></li><li><a href="https://theskylive.com/sky/stars/nunki-sigma-sagittarii-star" target="_blank" rel="noopener">TheSkyLive — Nunki</a></li><li><a href="https://nominatim.org/" target="_blank" rel="noopener">Nominatim</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></li></ul></div></details></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

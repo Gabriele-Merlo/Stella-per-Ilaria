@@ -1,0 +1,4 @@
+NUNKI — Una stella per Ilaria
+Versione: 1.0.0
+Data build: 18 dicembre 2026
+Tipo: sito statico responsive, HTML/CSS/JavaScript nativi
